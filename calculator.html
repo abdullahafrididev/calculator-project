@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+
+  <link rel="stylesheet" href="calculator.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="calc">
+
+    <div class="display">
+      <div class="expr" id="expr"></div>
+      <div class="result" id="result">0</div>
+    </div>
+
+    <div class="btn-grid">
+
+      <button class="btn ac" onclick="calcAC()">AC</button>
+      <button class="btn sign" onclick="calcSign()">+/−</button>
+      <button class="btn pct" onclick="calcPct()">%</button>
+      <button class="btn op" onclick="calcOp('/')">÷</button>
+
+      <button class="btn num" onclick="calcNum('7')">7</button>
+      <button class="btn num" onclick="calcNum('8')">8</button>
+      <button class="btn num" onclick="calcNum('9')">9</button>
+      <button class="btn op" onclick="calcOp('*')">×</button>
+
+      <button class="btn num" onclick="calcNum('4')">4</button>
+      <button class="btn num" onclick="calcNum('5')">5</button>
+      <button class="btn num" onclick="calcNum('6')">6</button>
+      <button class="btn op" onclick="calcOp('-')">−</button>
+
+      <button class="btn num" onclick="calcNum('1')">1</button>
+      <button class="btn num" onclick="calcNum('2')">2</button>
+      <button class="btn num" onclick="calcNum('3')">3</button>
+      <button class="btn op" onclick="calcOp('+')">+</button>
+
+      <button class="btn num zero" onclick="calcNum('0')">0</button>
+      <button class="btn num" onclick="calcDot()">.</button>
+      <button class="btn eq" onclick="calcEq()">=</button>
+
+    </div>
+
+  </div>
+
+  <script src="calculator.js"></script>
+
+</body>
+</html>
